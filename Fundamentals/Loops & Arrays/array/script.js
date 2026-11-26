@@ -23,15 +23,21 @@ for(let fruit of fruits)
 {
     // alert(fruit);
 }
-
  arrr = [10, 20, 30, 40, 50];
 
-    arrr.push(60); //add at the end
-
-    arrr.shift(0); //remove from start
-
-    delete arrr[3]; // this method is called splice
+    arrr.splice(1, 0, 11, 12, 13, 14, 15);
+    // delete arrr[3]; // this method is called splice
     
 
-    console.log(arrr);
 
+numbers = [1, 2, 5];
+
+numbers.splice(-1, 0, 3, 4);
+
+arr1 = ["one", "two"];
+arr2 = ["zero"];
+
+alert( arr1.concat(["four", "five", "six"], arr2));
+
+ arr1.splice(0, 0,...arr2);
+ console.log(arr1);
