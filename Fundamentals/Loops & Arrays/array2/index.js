@@ -17,7 +17,7 @@ let shop = ["speaker", "keyboard", "lamp"];
 shop.forEach((item, index, array) => {
     // alert(`${item} is at index${index} in ${array}`);
 }); //here most of the time u will only use item and index, array is not used much 
-    //since it does not have any use for logic building 
+    //since it does not have much use for logic building 
 
 const search = [10, 1, 2, 3, 4, 5, 6, 7, 8, 9 , 10];
 
@@ -53,3 +53,16 @@ const Users = [ {name: "bhargav"}, {name:"mahek"}, {name:"super-saiyan"}, {name:
 const UserList = Users.map(item => ` <li>${item.name}</li>`);
 
 console.log(UserList);
+
+
+let num = [1, 2, 3, 4];
+
+let double = num.map(item => item * 2);
+console.log(double);
+
+let price = [50, 150, 250, 350];
+
+let finalPrice = price.filter(item => "\u20B9" + item > 100,);
+// let finalPrice = finalPrice1.map(item => "\u20B9" + item);
+console.log(finalPrice);
+
